@@ -191,7 +191,6 @@ class QueryCreatorPrompt(dspy.Signature):
 
     IMPORTANT NOTE: any query you perform will be on the FULL collection, not a filtered subset from any previous steps.
     So ensure that you use consistent filters and other arguments across all queries.
-    Do not enclose any answers in ```python or ```.
     All classes are defined already, you do not need to write any code. Just provide the correct arguments according to the schema.
     """
 
